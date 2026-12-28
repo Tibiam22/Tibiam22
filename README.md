@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Tayven Ibiam — Data engineering, AI, homelab and robotics"/></p>
 
-# Hello, I'm Tayven
+# Hey, I'm Tayven!
 
 I'm a junior data engineer who learns by building and documenting real systems. My interests span data science, AI and machine learning, motorsports, robotics and self-hosted infrastructure. Long term, I want to use classical machine learning and AI to support medical research and improve healthcare workflows.
 
