@@ -1,17 +1,58 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Tayven Ibiam — Data engineering, AI, homelab and robotics"/></p>
+<p align="center"><img src="assets/banner.jpg" width="100%" alt="Tayven Ibiam — data engineering, AI, homelab and robotics; sunset over a river"/></p>
 
 # Hey, I'm Tayven!
 
-I'm a junior data engineer who learns by building and documenting real systems. My interests span data science, AI and machine learning, motorsports, robotics and self-hosted infrastructure. Long term, I want to use classical machine learning and AI to support medical research and improve healthcare workflows.
+I enjoy learning by building systems, experimenting, breaking things, fixing them, and sharing what I discover. I'm interested in data science, AI, motorsports, robotics and homelabbing. My long-term goal is to use machine learning to contribute to medical research and improve healthcare workflows.
 
 <p align="center">
 <a href="https://www.linkedin.com/in/tayven-ibiam-28887119a/"><img src="https://img.shields.io/badge/LinkedIn-152b3c?style=for-the-badge&amp;logo=linkedin&amp;logoColor=67e8f9" alt="LinkedIn"/></a>
 <a href="mailto:tayvenibiam@gmail.com"><img src="https://img.shields.io/badge/Email-152b3c?style=for-the-badge&amp;logo=gmail&amp;logoColor=67e8f9" alt="Email"/></a>
 </p>
 
-[Projects](#featured-projects) · [Engineering stack](#engineering-stack) · [Homelab](#homelab) · [Learning focus](#learning-focus) · [Activity](#public-project-activity)
+[At a glance](#at-a-glance) · [Homelab](#homelab) · [Self-hosted services](#self-hosted-services) · [Projects](#open-source-and-public-projects) · [Engineering stack](#engineering-stack) · [Learning focus](#learning-focus) · [Content & community](#content-and-community)
 
-## Featured projects
+## At a glance
+
+**Day job:** Aspiring Junior Data Engineer, primarily self-taught through homelabbing, curiosity, and hands-on experience, in addition to studying Computational Data Science at Utah Valley University (UVU).
+
+**Desktop:** Windows is my current daily driver, with plans to switch to Linux. I already use Linux on my homelab servers.
+
+**Homelab:** I am actively upgrading my self-hosted infrastructure to learn AI systems, data engineering, networking, Linux administration, distributed computing and high availability. I want to keep persistent services and data on hardware I own wherever practical.
+
+**Self-hosted:** I run LearnHarness, PaceIQ and Minecraft today. I'm planning a broader collection of services for data, AI, files, documents, media, monitoring, networking and home automation, including an open-source, Alexa-style local voice assistant built around Home Assistant.
+
+**Content:** I want to share things I've learned, interesting technical topics, project developments, experiments and the mistakes that teach me something.
+
+**Cares about:** End-to-end encryption, community support, privacy rights, owning your infrastructure, and free access to information.
+
+## Homelab
+
+[**Enter the homelab**](https://github.com/Tibiam22/homelab) · [Engineering journal](https://github.com/Tibiam22/homelab/tree/main/journal) · [Hardware inventory](https://github.com/Tibiam22/homelab/blob/main/docs/hardware.md) · [Future services](https://github.com/Tibiam22/homelab/blob/main/docs/target.md) · [Roadmap](https://github.com/Tibiam22/homelab/blob/main/docs/roadmap.md)
+
+<p align="center"><a href="https://github.com/Tibiam22/homelab"><img width="95%" src="https://raw.githubusercontent.com/Tibiam22/homelab/main/assets/architecture.svg" alt="Current AI server, Lenovo Minecraft and network gateway; future OptiPlex router, application/storage and AI nodes"/></a></p>
+
+| Node | Current role | Future direction |
+| --- | --- | --- |
+| [AI main server](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/ai-main.md) | Proxmox tower; LearnHarness, PaceIQ, RTX 3070 and RTX 2060 Super | Local model serving, embeddings, ML and data engineering; migrate stable services as dedicated nodes arrive |
+| [Lenovo](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/lenovo.md) | Running Minecraft server | Continue community gaming and evaluate separate recovery capacity |
+| [Dell OptiPlex / router](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/router.md) | Planned dedicated router; not deployed yet | Routing/firewall, VLAN segmentation and network learning |
+| [Existing router](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/router.md#current-gateway) | Existing network gateway; model and firmware not documented here | Migrate to the OptiPlex only after validation and a rollback plan |
+| [Application and AI expansion](https://github.com/Tibiam22/homelab/blob/main/docs/target.md) | Proposed, not yet deployed | PowerEdge storage/app server, one DGX Spark and later a second, managed networking, backups and Kubernetes experimentation |
+
+The core-services and applications VMs are retirement candidates. I will verify dependencies and backups before removing them.
+
+## Self-hosted services
+
+- **Applications running today:** [LearnHarness](https://github.com/Tibiam22/learnharness), [PaceIQ](https://github.com/Tibiam22/PaceIQ-Community), and [Minecraft](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/lenovo.md).
+- **Planned AI and data platform:** local LLMs, embeddings, semantic retrieval, MLflow, JupyterLab, Airflow, dbt, durable PostgreSQL and Redis.
+- **Planned personal services:** Nextcloud, Paperless-ngx, Vaultwarden, File Browser, media library services, monitoring and backups.
+- **Home automation:** Home Assistant with MQTT and ESPHome; I want to experiment with a privacy-minded, open-source Alexa-style voice assistant using local speech recognition, intent processing and speech synthesis where practical.
+
+[Full service catalog and placement](https://github.com/Tibiam22/homelab/blob/main/docs/target.md) · [Home automation and voice assistant plans](https://github.com/Tibiam22/homelab/blob/main/docs/home-automation.md)
+
+## Open source and public projects
+
+Two of my major ongoing projects are **PaceIQ (AI Race Engineer)** and **LearnHarness**. PaceIQ has a public community showcase; LearnHarness is an open-source upstream project that I forked and am adapting for my self-hosted learning environment. Private production components and learner or race data are not part of the public showcases.
 
 <p align="center">
 <a href="https://github.com/Tibiam22/PaceIQ-Community"><img src="assets/projects/pace.svg" width="32%" alt="PaceIQ — Interactive prototype"/></a>
@@ -44,16 +85,6 @@ I'm a junior data engineer who learns by building and documenting real systems. 
 
 I'm expanding my skills in machine learning, data science, distributed systems, Kubernetes and robotics; badges are technologies used or studied, not a claim of certification or production expertise.
 
-## Homelab
-
-[**Explore the homelab →**](https://github.com/Tibiam22/homelab)
-
-My Proxmox-based lab is currently focused on two workloads: LearnHarness and PaceIQ. The long-term plan is a physical multi-node environment for self-hosted applications, persistent data, local AI inference, and learning distributed systems and high availability.
-
-<p align="center"><a href="https://github.com/Tibiam22/homelab"><img width="90%" src="https://raw.githubusercontent.com/Tibiam22/homelab/main/assets/architecture.svg" alt="Current two-workload Proxmox setup and planned application storage and AI nodes"/></a></p>
-
-The homelab repository documents current hardware, planned services, the future DGX Spark / application-server architecture, and the migration and recovery roadmap. Operational addresses, credentials and personal telemetry stay private.
-
 ## Learning focus
 
 - **Data engineering:** reliable ingestion, data modeling, orchestration, quality and observability.
@@ -63,10 +94,16 @@ The homelab repository documents current hardware, planned services, the future 
 - **Robotics:** sensors, control, perception and compute.
 - **Infrastructure:** self-hosting, containers, GPU workloads, Kubernetes and distributed systems.
 
-## Public project activity
+## Content and community
 
-<img src="assets/activity.svg" width="100%" alt="Automatically refreshed public project statistics and recent activity"/>
+I'm planning to create dedicated accounts for sharing my engineering journey:
 
-The snapshot covers selected original public portfolio repositories, not private work or upstream LearnHarness activity. Repository stars measure attention, not adoption; language bytes measure tracked code volume, not proficiency.
+| Platform | Purpose | Status |
+| --- | --- | --- |
+| YouTube | Project walkthroughs, technical explanations, experiments and lessons learned | Planned |
+| Instagram | Short project updates, progress photos, demos and interesting technical discoveries | Planned |
+| Discord | One community with areas for PaceIQ, LearnHarness and Minecraft | Planned |
 
-[How these visuals are generated](docs/automation.md)
+I'll add the official links here once the accounts and community are ready.
+
+My goal is to document both what works and what doesn't, share useful knowledge freely, and build a community around learning and creating.
