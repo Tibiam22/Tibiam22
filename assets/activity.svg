@@ -1,1 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img"><title>Project activity: awaiting automated snapshot</title><defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101820"/><stop offset="1" stop-color="#0b2436"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#25465a" stroke-opacity=".26"/></pattern></defs><rect x="1" y="1" width="958" height="148" rx="14" fill="url(#bg)" stroke="#294d63"/><rect x="1" y="1" width="958" height="148" rx="14" fill="url(#grid)"/><text x="29" y="42" fill="#67e8f9" font-family="monospace" font-size="15">PROJECT ACTIVITY</text><text x="29" y="82" fill="#f0f7ff" font-size="26" font-weight="700" font-family="system-ui,sans-serif">Awaiting first automated snapshot</text><text x="29" y="116" fill="#b8d1e5" font-size="16" font-family="system-ui,sans-serif">The daily workflow records public project activity and language composition.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img">
+<title>Selected original public project metrics and recent default-branch activity</title>
+<rect x="1" y="1" width="958" height="288" rx="14" fill="#101820" stroke="#294d63"/>
+<text x="25" y="32" fill="#67e8f9" font-family="system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="start">SELECTED PUBLIC PROJECTS</text>
+<text x="935" y="32" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="end">Snapshot 2026-12-28 UTC</text>
+<text x="25" y="76" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="29" font-weight="700" text-anchor="start">5</text>
+<text x="25" y="97" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="start">repositories</text>
+<text x="167" y="76" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="29" font-weight="700" text-anchor="start">0</text>
+<text x="167" y="97" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="start">stars</text>
+<text x="309" y="76" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="29" font-weight="700" text-anchor="start">0</text>
+<text x="309" y="97" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="start">forks</text>
+<text x="25" y="134" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="start">Default-branch commits per UTC week</text>
+<path d="M25 241H490" stroke="#526a7a"/>
+<rect x="33" y="241.0" width="35" height="1.0" rx="3" fill="#22d3ee" opacity="1"/>
+<text x="50" y="233.0" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="11" font-weight="400" text-anchor="middle">0</text>
+<text x="50" y="256" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="10" font-weight="400" text-anchor="middle">11/09</text>
+<rect x="90" y="230.7" width="35" height="10.3" rx="3" fill="#22d3ee" opacity="1"/>
+<text x="107" y="222.71428571428572" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="11" font-weight="400" text-anchor="middle">1</text>
+<text x="107" y="256" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="10" font-weight="400" text-anchor="middle">11/16</text>
+<rect x="147" y="241.0" width="35" height="1.0" rx="3" fill="#22d3ee" opacity="1"/>
+<text x="164" y="233.0" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="11" font-weight="400" text-anchor="middle">0</text>
+<text x="164" y="256" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="10" font-weight="400" text-anchor="middle">11/23</text>
+<rect x="204" y="241.0" width="35" height="1.0" rx="3" fill="#22d3ee" opacity="1"/>
+<text x="221" y="233.0" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="11" font-weight="400" text-anchor="middle">0</text>
+<text x="221" y="256" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="10" font-weight="400" text-anchor="middle">11/30</text>
+<rect x="261" y="199.9" width="35" height="41.1" rx="3" fill="#22d3ee" opacity="1"/>
+<text x="278" y="191.85714285714286" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="11" font-weight="400" text-anchor="middle">4</text>
+<text x="278" y="256" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="10" font-weight="400" text-anchor="middle">12/07</text>
+<rect x="318" y="241.0" width="35" height="1.0" rx="3" fill="#22d3ee" opacity="1"/>
+<text x="335" y="233.0" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="11" font-weight="400" text-anchor="middle">0</text>
+<text x="335" y="256" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="10" font-weight="400" text-anchor="middle">12/14</text>
+<rect x="375" y="199.9" width="35" height="41.1" rx="3" fill="#22d3ee" opacity="1"/>
+<text x="392" y="191.85714285714286" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="11" font-weight="400" text-anchor="middle">4</text>
+<text x="392" y="256" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="10" font-weight="400" text-anchor="middle">12/21</text>
+<rect x="432" y="169.0" width="35" height="72.0" rx="3" fill="#22d3ee" opacity="0.65"/>
+<text x="449" y="161.0" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="11" font-weight="400" text-anchor="middle">7</text>
+<text x="449" y="256" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="10" font-weight="400" text-anchor="middle">12/28</text>
+<text x="25" y="277" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11" font-weight="400" text-anchor="start">Latest week is partial</text>
+<path d="M515 49V264" stroke="#294d63"/>
+<text x="540" y="76" fill="#f0f7ff" font-family="system-ui,sans-serif" font-size="17" font-weight="600" text-anchor="start">Tracked language bytes</text>
+<text x="540" y="106" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="start">HTML</text>
+<text x="935" y="106" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="end">32.2%</text>
+<rect x="540" y="112" width="395" height="7" rx="3" fill="#253c4b"/>
+<rect x="540" y="112" width="127.4" height="7" rx="3" fill="#22d3ee"/>
+<text x="540" y="137" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="start">Python</text>
+<text x="935" y="137" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="end">26.6%</text>
+<rect x="540" y="143" width="395" height="7" rx="3" fill="#253c4b"/>
+<rect x="540" y="143" width="105.2" height="7" rx="3" fill="#22d3ee"/>
+<text x="540" y="168" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="start">JavaScript</text>
+<text x="935" y="168" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="end">20.4%</text>
+<rect x="540" y="174" width="395" height="7" rx="3" fill="#253c4b"/>
+<rect x="540" y="174" width="80.6" height="7" rx="3" fill="#22d3ee"/>
+<text x="540" y="199" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="start">C++</text>
+<text x="935" y="199" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="end">16.4%</text>
+<rect x="540" y="205" width="395" height="7" rx="3" fill="#253c4b"/>
+<rect x="540" y="205" width="64.8" height="7" rx="3" fill="#22d3ee"/>
+<text x="540" y="230" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="start">CSS</text>
+<text x="935" y="230" fill="#b8d1e5" font-family="system-ui,sans-serif" font-size="12" font-weight="400" text-anchor="end">4.0%</text>
+<rect x="540" y="236" width="395" height="7" rx="3" fill="#253c4b"/>
+<rect x="540" y="236" width="15.7" height="7" rx="3" fill="#22d3ee"/>
+</svg>
