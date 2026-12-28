@@ -65,12 +65,13 @@ Two of my major ongoing projects are **PaceIQ (AI Race Engineer)** and **LearnHa
 | Node | Current role | Future direction |
 | --- | --- | --- |
 | [AI main server](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/ai-main.md) | Proxmox tower; LearnHarness, PaceIQ, RTX 3070 and RTX 2060 Super | Local model serving, embeddings, ML and data engineering; migrate stable services as dedicated nodes arrive |
-| [Lenovo](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/lenovo.md) | Running Minecraft server | Continue community gaming and evaluate separate recovery capacity |
-| [Dell OptiPlex / router](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/router.md) | Planned dedicated router; not deployed yet | Routing/firewall, VLAN segmentation and network learning |
+| [Lenovo](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/lenovo.md) | Proxmox, Core i5-8500, ~16 GB RAM; running Minecraft | Continue community gaming and evaluate separate recovery capacity |
+| [Gaming PC](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/gaming-pc.md) | Ryzen 7 5800X, RTX 5070 Ti, 32 GB RAM | Supplementary LearnHarness inference when available (planned) |
+| [Dell OptiPlex / router](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/router.md) | Planned dedicated router; not deployed yet | OPNsense, routing/firewall, VLAN segmentation and network learning |
 | [Existing router](https://github.com/Tibiam22/homelab/blob/main/docs/nodes/router.md#current-gateway) | Existing network gateway; model and firmware not documented here | Migrate to the OptiPlex only after validation and a rollback plan |
 | [Application and AI expansion](https://github.com/Tibiam22/homelab/blob/main/docs/target.md) | Proposed, not yet deployed | PowerEdge storage/app server, one DGX Spark and later a second, managed networking, backups and Kubernetes experimentation |
 
-The core-services and applications VMs are retirement candidates. I will verify dependencies and backups before removing them.
+Because the AI main server has limited RAM and I plan to upgrade its hardware soon, I am currently focusing it on LearnHarness and PaceIQ. The core-services and applications VMs are retirement candidates; I will verify dependencies and backups before removing them. Google Drive backups are planned, with restore verification still pending.
 
 ## Engineering stack
 
